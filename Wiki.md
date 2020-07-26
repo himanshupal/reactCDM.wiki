@@ -1,0 +1,2 @@
+In this project we (2 students) are trying to create an ERP SW like webapp in REACT to manage the data of college students.
+We are starting with saving students and teachers basic data and attendence & we plan to further expand it to a level when we can also manage the marks gained by students, library details, fee record etc.
